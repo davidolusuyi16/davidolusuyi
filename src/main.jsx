@@ -7,10 +7,11 @@ import { HomePage } from "./pages/HomePage.jsx";
 import { MenuPage } from "./pages/MenuPage.jsx";
 
 function App() {
-  const [path, setPath] = useState(window.location.pathname);
+  const getRoute = () => (window.location.pathname === "/menu" ? "/menu" : "/");
+  const [path, setPath] = useState(getRoute);
 
   useEffect(() => {
-    const onPopState = () => setPath(window.location.pathname);
+    const onPopState = () => setPath(getRoute());
     window.addEventListener("popstate", onPopState);
     return () => window.removeEventListener("popstate", onPopState);
   }, []);
@@ -22,7 +23,7 @@ function App() {
     }
 
     window.history.pushState({}, "", href);
-    setPath(window.location.pathname);
+    setPath(getRoute());
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
