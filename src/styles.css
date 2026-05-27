@@ -17,10 +17,6 @@
     background: #0b0908;
   }
 
-  body.react-ready #fallback-menu {
-    display: none;
-  }
-
   img {
     display: block;
     max-width: 100%;

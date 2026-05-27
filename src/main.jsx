@@ -38,11 +38,4 @@ function App() {
   );
 }
 
-const appRoot = document.getElementById("app");
-
-try {
-  createRoot(appRoot).render(<App />);
-  document.body.classList.add("react-ready");
-} catch (error) {
-  console.error("LaBella app failed to render", error);
-}
+createRoot(document.getElementById("root")).render(<App />);
