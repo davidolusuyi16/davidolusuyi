@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="LaBella Lounge is a premium restaurant and lounge in Ebute-Metta, Lagos. Explore the lounge, reserve a table, and browse the dedicated menu page."
+      content="LaBella Lounge is a premium restaurant and lounge in Ebute-Metta, Lagos. Reserve a table, order on WhatsApp, and experience elegant nightlife dining."
     />
     <title>LaBella Lounge | Restaurant & Lounge in Lagos</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -14,9 +14,395 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="LaBella Lounge home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="logo-seal" viewBox="0 0 64 64">
+            <defs>
+              <linearGradient id="logoGold" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#fff1b8" />
+                <stop offset="0.45" stop-color="#d8a84f" />
+                <stop offset="1" stop-color="#8f3dff" />
+              </linearGradient>
+            </defs>
+            <circle class="logo-ring" cx="32" cy="32" r="29" />
+            <circle class="logo-inner" cx="32" cy="32" r="22" />
+            <path class="logo-spark" d="M32 8l2.6 7.1L42 17.5l-7.4 2.4L32 27l-2.6-7.1L22 17.5l7.4-2.4L32 8Z" />
+            <path class="logo-monogram" d="M20 45V20h6v19h15v6H20Z" />
+            <path class="logo-wave" d="M38 23c5 0 8 3 8 7s-3.2 7.2-8.7 7.2H31V23h7Zm-1 9.1c2 0 3.2-.8 3.2-2.2S39 27.8 37 27.8h-.4v4.3h.4Z" />
+          </svg>
+        </span>
+        <span>LaBella Lounge</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        data-nav-toggle
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" data-nav aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#experience">Experience</a>
+        <a href="#location">Location</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-reserve" href="https://wa.me/2347068318737?text=I%20want%20to%20make%20a%20reservation%20at%20LaBella%20Lounge" target="_blank" rel="noopener">Reserve</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="LaBella Lounge welcome">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <div class="hero-layout">
+          <div class="hero-content reveal">
+            <p class="eyebrow">Restaurant & Lounge - Ebute-Metta, Lagos</p>
+            <h1>Welcome to LaBella Lounge</h1>
+            <p class="hero-copy">Where taste meets elegance in the heart of Lagos.</p>
+
+            <div class="hero-actions">
+              <a
+                class="btn btn-primary"
+                href="https://wa.me/2347068318737?text=I%20want%20to%20make%20a%20reservation%20at%20LaBella%20Lounge"
+                target="_blank"
+                rel="noopener"
+              >
+                Reserve a Table
+              </a>
+              <a
+                class="btn btn-secondary"
+                href="https://wa.me/2347068318737?text=I%20want%20to%20order%20from%20LaBella%20Lounge"
+                target="_blank"
+                rel="noopener"
+              >
+                Order on WhatsApp
+              </a>
+            </div>
+
+            <div class="hero-stats" aria-label="LaBella Lounge highlights">
+              <span>4.8 star rating</span>
+              <span>Open daily until 12 AM</span>
+              <span>Dine-in - Takeaway - Delivery</span>
+            </div>
+          </div>
+
+          <aside class="hero-card reveal" aria-label="Quick reservation details">
+            <p class="eyebrow">Tonight at LaBella</p>
+            <h2>Premium tables, late plates, smooth drinks.</h2>
+            <div class="hero-card-list">
+              <p><span>Best for</span>Dates, birthdays, hangouts</p>
+              <p><span>Average spend</span>&#8358;1,000 - &#8358;10,000 per person</p>
+              <p><span>Hours</span>Open daily, closes 12 AM</p>
+            </div>
+            <a class="btn btn-primary" href="https://wa.me/2347068318737?text=I%20want%20to%20book%20a%20table%20at%20LaBella%20Lounge" target="_blank" rel="noopener">
+              Book on WhatsApp
+            </a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="LaBella Lounge quick facts">
+        <div class="trust-item reveal">
+          <strong>4.8/5</strong>
+          <span>Guest rating</span>
+        </div>
+        <div class="trust-item reveal">
+          <strong>52+</strong>
+          <span>Customer reviews</span>
+        </div>
+        <div class="trust-item reveal">
+          <strong>12 AM</strong>
+          <span>Late-night dining</span>
+        </div>
+        <div class="trust-item reveal">
+          <strong>Glovo</strong>
+          <span>Delivery partner</span>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-inner about-grid">
+          <div class="section-copy reveal">
+            <p class="eyebrow">About LaBella</p>
+            <h2>Elegant dining, late-night rhythm, and a Lagos lounge mood.</h2>
+            <p>
+              LaBella Lounge blends relaxed luxury with a cinematic nightlife atmosphere.
+              It is made for romantic dates, stylish hangouts, celebrations, and late-night
+              dining with great food, smooth drinks, and a room that feels special from the
+              moment you walk in.
+            </p>
+          </div>
+
+          <div class="about-card reveal">
+            <div class="rating">
+              <strong>4.8</strong>
+              <span>star rating from 52 reviews</span>
+            </div>
+            <div class="info-list">
+              <p><span>Location</span>Bola St, Glover St & Ebute-Metta, Lagos</p>
+              <p><span>Hours</span>Open daily - closes at 12 AM</p>
+              <p><span>Price</span>₦1,000 - ₦10,000 per person</p>
+              <p><span>Partner</span>Delivery available through Glovo</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section menu" id="menu">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Menu Preview</p>
+            <h2>Signature tastes for golden nights.</h2>
+            <p>Explore guest favorites, from Lagos classics to cocktails made for the lounge.</p>
+          </div>
+
+          <div class="menu-grid">
+            <article class="menu-card reveal">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/A_Nigeria_Jollof_Rice_with_chicken.jpg/1280px-A_Nigeria_Jollof_Rice_with_chicken.jpg"
+                alt="A plate of Nigerian jollof rice with chicken"
+              />
+              <div>
+                <h3>Jollof Rice & Chicken</h3>
+                <p>Smoky party-style rice served with tender seasoned chicken.</p>
+                <span>₦2,000 - ₦6,000</span>
+                <a href="https://wa.me/2347068318737?text=I%20want%20to%20order%20Jollof%20Rice%20and%20Chicken%20from%20LaBella%20Lounge" target="_blank" rel="noopener">Order on WhatsApp</a>
+              </div>
+            </article>
+
+            <article class="menu-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?auto=format&fit=crop&w=900&q=80"
+                alt="Grilled fish platter with sides"
+              />
+              <div>
+                <h3>Grilled Fish Platter</h3>
+                <p>Char-grilled fish with spicy sauce, sides, and a bold lounge finish.</p>
+                <span>₦4,000 - ₦8,000</span>
+                <a href="https://wa.me/2347068318737?text=I%20want%20to%20order%20Grilled%20Fish%20Platter%20from%20LaBella%20Lounge" target="_blank" rel="noopener">Order on WhatsApp</a>
+              </div>
+            </article>
+
+            <article class="menu-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=900&q=80"
+                alt="BBQ chicken wings"
+              />
+              <div>
+                <h3>BBQ Wings</h3>
+                <p>Sticky, smoky, saucy wings made for sharing over music and drinks.</p>
+                <span>₦2,500 - ₦6,500</span>
+                <a href="https://wa.me/2347068318737?text=I%20want%20to%20order%20BBQ%20Wings%20from%20LaBella%20Lounge" target="_blank" rel="noopener">Order on WhatsApp</a>
+              </div>
+            </article>
+
+            <article class="menu-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=900&q=80"
+                alt="Signature cocktails at a lounge bar"
+              />
+              <div>
+                <h3>Signature Cocktails</h3>
+                <p>Elegant pours, glowing bar energy, and flavors built for the night.</p>
+                <span>₦2,000 - ₦8,000</span>
+                <a href="https://wa.me/2347068318737?text=I%20want%20to%20order%20Signature%20Cocktails%20from%20LaBella%20Lounge" target="_blank" rel="noopener">Order on WhatsApp</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section experience" id="experience">
+        <div class="section-inner experience-grid">
+          <div class="experience-copy reveal">
+            <p class="eyebrow">The Lounge Vibe</p>
+            <h2>Not just a restaurant - it is an unforgettable experience.</h2>
+            <p>
+              Come for the food, stay for the glow. LaBella Lounge brings together
+              comfortable seating, mood lighting, cocktails, music, and a social energy
+              made for nights that deserve better than ordinary.
+            </p>
+            <a class="btn btn-primary" href="tel:07068318737">Call 0706 831 8737</a>
+          </div>
+
+          <div class="gallery">
+            <figure class="gallery-item tall reveal">
+              <img
+                src="https://images.unsplash.com/photo-1566417713940-fe7c737a9ef2?auto=format&fit=crop&w=900&q=80"
+                alt="Luxury lounge seating with warm lights"
+              />
+            </figure>
+            <figure class="gallery-item reveal">
+              <img
+                src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=900&q=80"
+                alt="Night restaurant dining area"
+              />
+            </figure>
+            <figure class="gallery-item reveal">
+              <img
+                src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=900&q=80"
+                alt="Cocktail bar with glowing shelves"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section occasions" aria-label="Perfect occasions">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Perfect For</p>
+            <h2>Bring the right people. We will set the mood.</h2>
+          </div>
+
+          <div class="occasion-grid">
+            <article class="occasion-card reveal">
+              <span>01</span>
+              <h3>Date Nights</h3>
+              <p>Soft lighting, intimate tables, and food made for a memorable evening.</p>
+            </article>
+            <article class="occasion-card reveal">
+              <span>02</span>
+              <h3>Birthday Tables</h3>
+              <p>Gather friends, order plates to share, and keep the celebration moving.</p>
+            </article>
+            <article class="occasion-card reveal">
+              <span>03</span>
+              <h3>After-work Drinks</h3>
+              <p>A relaxed lounge setting for cocktails, conversation, and late bites.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services" id="services" aria-label="Services">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Services</p>
+            <h2>Choose your LaBella moment.</h2>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card reveal">
+              <span class="service-icon" aria-hidden="true">01</span>
+              <h3>Dine-in</h3>
+              <p>Settle into the lounge and enjoy the full LaBella atmosphere.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="service-icon" aria-hidden="true">02</span>
+              <h3>Takeaway</h3>
+              <p>Pick up your favorites fresh, packed, and ready for the night.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="service-icon" aria-hidden="true">03</span>
+              <h3>Delivery</h3>
+              <p>Order directly on WhatsApp or through Glovo where available.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="service-icon" aria-hidden="true">04</span>
+              <h3>Reservations</h3>
+              <p>Book ahead for dates, birthdays, hangouts, and special tables.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section location" id="location">
+        <div class="section-inner location-grid">
+          <div class="location-card reveal">
+            <p class="eyebrow">Find Us</p>
+            <h2>Inside LSDP Housing Estate, Ebute-Metta.</h2>
+            <p>Bola St, Glover St & Ebute-Metta, Lagos, Nigeria.</p>
+            <a
+              class="btn btn-primary"
+              href="https://www.google.com/maps/search/?api=1&query=Ebute-Metta%20Lagos%20Nigeria%20LSDP%20Housing%20Estate"
+              target="_blank"
+              rel="noopener"
+            >
+              Get Directions
+            </a>
+          </div>
+
+          <div class="map-frame reveal" aria-label="Map showing Ebute-Metta Lagos">
+            <iframe
+              title="Map of Ebute-Metta Lagos"
+              src="https://www.google.com/maps?q=Ebute-Metta%2C%20Lagos%2C%20Nigeria&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-inner contact-panel reveal">
+          <p class="eyebrow">Reservations & Orders</p>
+          <h2>Ready for a premium Lagos lounge night?</h2>
+          <p>Call, reserve, or place your order directly. We are open daily and close at 12 AM.</p>
+
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://wa.me/2347068318737?text=I%20want%20to%20make%20a%20reservation%20at%20LaBella%20Lounge" target="_blank" rel="noopener">
+              WhatsApp LaBella
+            </a>
+            <a class="btn btn-secondary" href="tel:07068318737">Call 0706 831 8737</a>
+            <a class="btn btn-ghost" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <a class="brand" href="#home" aria-label="LaBella Lounge home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg class="logo-seal" viewBox="0 0 64 64">
+              <circle class="logo-ring" cx="32" cy="32" r="29" />
+              <circle class="logo-inner" cx="32" cy="32" r="22" />
+              <path class="logo-spark" d="M32 8l2.6 7.1L42 17.5l-7.4 2.4L32 27l-2.6-7.1L22 17.5l7.4-2.4L32 8Z" />
+              <path class="logo-monogram" d="M20 45V20h6v19h15v6H20Z" />
+              <path class="logo-wave" d="M38 23c5 0 8 3 8 7s-3.2 7.2-8.7 7.2H31V23h7Zm-1 9.1c2 0 3.2-.8 3.2-2.2S39 27.8 37 27.8h-.4v4.3h.4Z" />
+            </svg>
+          </span>
+          <span>LaBella Lounge</span>
+        </a>
+        <p>Taste. Luxury. Experience.</p>
+      </div>
+      <div class="footer-links">
+        <a href="tel:07068318737">Call</a>
+        <a href="https://wa.me/2347068318737" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+      <p class="copyright">Copyright <span data-year></span> LaBella Lounge. All rights reserved.</p>
+      <p class="image-credit">
+        Jollof photo:
+        <a href="https://commons.wikimedia.org/wiki/File:A_Nigeria_Jollof_Rice_with_chicken.jpg" target="_blank" rel="noopener">Ei'eke</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.
+      </p>
+    </footer>
+
+    <div class="floating-actions" aria-label="Quick contact">
+      <a href="tel:07068318737" aria-label="Call LaBella Lounge">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6.6 10.8c1.5 3 3.7 5.2 6.6 6.6l2.2-2.2c.3-.3.8-.4 1.2-.3 1.3.4 2.6.6 4 .6.7 0 1.2.5 1.2 1.2v3.5c0 .7-.5 1.2-1.2 1.2C10.4 21.8 2.2 13.6 2.2 3.4c0-.7.5-1.2 1.2-1.2h3.5c.7 0 1.2.5 1.2 1.2 0 1.4.2 2.7.6 4 .1.4 0 .9-.3 1.2l-1.8 2.2Z" />
+        </svg>
+      </a>
+      <a href="https://wa.me/2347068318737?text=I%20want%20to%20make%20a%20reservation%20at%20LaBella%20Lounge" target="_blank" rel="noopener" aria-label="WhatsApp LaBella Lounge">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M19.1 4.8A9.8 9.8 0 0 0 3.7 16.6L2.3 22l5.5-1.4A9.8 9.8 0 0 0 22 11.9c0-2.6-1-5.1-2.9-7.1Zm-7.2 15.4c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.3.9.9-3.2-.2-.3a8.1 8.1 0 1 1 7.2 4Zm4.5-6.1c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.1s.9 2.5 1 2.6c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1 0-.1-.2-.2-.4-.3Z" />
+        </svg>
+      </a>
+    </div>
+
+    <script src="script.js"></script>
   </body>
 </html>
